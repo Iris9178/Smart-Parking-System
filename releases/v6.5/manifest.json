@@ -1,0 +1,46 @@
+{
+  "version": "V6.5",
+  "sanitized": true,
+  "updated": "2026-12-19T19:21:57+08:00",
+  "devices": {
+    "controller": "V6.5",
+    "entry": "V6.5",
+    "exit": "V6.5",
+    "parking_sensor": "V4"
+  },
+  "note": "Public sanitized snapshot. All credentials were cleared; re-enter local values before deploying. Not the checksums of the on-site originals.",
+  "files": {
+    "controller/smart_parking_controller.py": {
+      "bytes": 410444,
+      "sha256": "346db09cf56cccb1acc7bc39e4654f8f041429f290e3c895e005dce82fdc50fe"
+    },
+    "controller/smart_parking_controller_可读源码.py": {
+      "bytes": 625992,
+      "sha256": "9ec312a64bc2d0b303d47aff4c74bed9ca391cb5294d586d33c9276a19faa0c9"
+    },
+    "controller/管理端V6.5-3D.mpcode": {
+      "bytes": 297106,
+      "sha256": "8bebec92fc840ccd292f223a1034e023b9845ae6d3dba2e1e097542a4bc35d86"
+    },
+    "entry/smart_parking_entry.py": {
+      "bytes": 235181,
+      "sha256": "f0effb2c870420b9e92c1bb8b866a5036324bc85f69ba1fe5a7cd087453afaa4"
+    },
+    "entry/入口端V6.5.mpcode": {
+      "bytes": 72457,
+      "sha256": "6acdefecf750a47eb25ee80eec0eea12128541da550d256c5a81eea051a9001d"
+    },
+    "exit/smart_parking_exit.py": {
+      "bytes": 235179,
+      "sha256": "673e59c77ae77779dcecb5f550d9c85657f225680ac8d4017274399f2daf60c1"
+    },
+    "exit/出口端V6.5.mpcode": {
+      "bytes": 72457,
+      "sha256": "b8ee6b52031cb1bc6fe63d1d222a160ddbc1fa950620b0db1bc8571251776271"
+    },
+    "README.md": {
+      "bytes": 5740,
+      "sha256": "bf91b5536f0d02b2cf9b5dc5027609b66c57fb88f033446bf7bcc35a5a2f0db1"
+    }
+  }
+}

@@ -3,7 +3,7 @@
 > 基于 3 块 **行空板 UNIHIKER M10** 与 1 块 **ESP32-S** 的智能停车场模型，面向人工智能 / 发明类比赛展示。
 > 车辆从**入场 → 车牌识别 → 刷卡 / 会员 / 手动放行 → 抬杆 → 入库 → 落杆**，到**出场结算**的完整流程全部由开发板自主完成，正式运行时无需电脑参与。
 
-> **仓库说明（公开快照）**：本仓库以模块化开发源码、测试和文档为主。现场已部署的 V6.5 单文件版尚未回并到 `shared/` 模块化源码；`release/` 是较早的公开单文件版，不含现场凭据。真实 Wi-Fi、MQTT、百度云及签名密钥均不在仓库中。
+> **仓库说明（公开脱敏快照）**：本仓库以模块化开发源码、测试和文档为主，另在 [`releases/v6.5/`](releases/v6.5/README.md) 收录现场部署的三块 M10 V6.5 单文件程序、可读源码和 Mind+ 包（真实凭据已清空，使用前必须填写）。V6.5 的改动尚未回并到 `shared/` 模块化源码；`release/` 是较早的公开单文件版。真实 Wi-Fi、MQTT、百度云及签名密钥均不在仓库中。
 
 ![platform](https://img.shields.io/badge/platform-UNIHIKER%20M10%20%7C%20ESP32--S-0e7490) ![python](https://img.shields.io/badge/python-3.7%2B-3776ab) ![mqtt](https://img.shields.io/badge/MQTT-SIoT%20V2-4338ca) ![tests](https://img.shields.io/badge/tests-113%20passed-15803d)
 
@@ -198,6 +198,7 @@ smart-parking-system/
 │   └── plate_runtime.py          # 早期两板联调用的识别流程（保留供测试）
 ├── firmware/parking_sensor/      # 检测端 ESP32：Arduino C++（network_probe.ino + parking_slots.h）与 MicroPython 版本
 ├── release/                      # 最终版单文件程序（入口端/出口端/管理端 .py、检测端 .ino；公开版凭据已清空）
+├── releases/v6.5/                # 现场 M10 V6.5 三端公开脱敏快照、Mind+ 包与校验清单
 ├── tools/                        # 构建工具：生成含配置的 Mind+ 工程（.mpcode）
 ├── tests/                        # 自动化测试（unittest）与 ESP32 主机模拟测试
 ├── configs/
