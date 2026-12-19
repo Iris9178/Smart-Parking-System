@@ -11,28 +11,28 @@
   "note": "Public sanitized snapshot. All credentials were cleared; re-enter local values before deploying. Not the checksums of the on-site originals.",
   "files": {
     "controller/smart_parking_controller.py": {
-      "bytes": 410444,
-      "sha256": "346db09cf56cccb1acc7bc39e4654f8f041429f290e3c895e005dce82fdc50fe"
+      "bytes": 406633,
+      "sha256": "a49b6e76dbb0de33e13728cef6b1a6093cc4a24dd7ce9da60060a5ef1a9cf977"
     },
     "controller/smart_parking_controller_可读源码.py": {
-      "bytes": 625992,
-      "sha256": "9ec312a64bc2d0b303d47aff4c74bed9ca391cb5294d586d33c9276a19faa0c9"
+      "bytes": 617001,
+      "sha256": "9e09a39ed91fb3e6f88288d596cf4571c7982b822717f4073d3592b7fc052437"
     },
     "controller/管理端V6.5-3D.mpcode": {
       "bytes": 297106,
       "sha256": "8bebec92fc840ccd292f223a1034e023b9845ae6d3dba2e1e097542a4bc35d86"
     },
     "entry/smart_parking_entry.py": {
-      "bytes": 235181,
-      "sha256": "f0effb2c870420b9e92c1bb8b866a5036324bc85f69ba1fe5a7cd087453afaa4"
+      "bytes": 231444,
+      "sha256": "6b57b3c969af2afd308c042d523689a605565cd7977984452bc98f486d290500"
     },
     "entry/入口端V6.5.mpcode": {
       "bytes": 72457,
       "sha256": "6acdefecf750a47eb25ee80eec0eea12128541da550d256c5a81eea051a9001d"
     },
     "exit/smart_parking_exit.py": {
-      "bytes": 235179,
-      "sha256": "673e59c77ae77779dcecb5f550d9c85657f225680ac8d4017274399f2daf60c1"
+      "bytes": 231442,
+      "sha256": "207207b054cba2f236408ad2f3c4c998347d6cfdaa0a065659bd76ca03612665"
     },
     "exit/出口端V6.5.mpcode": {
       "bytes": 72457,
