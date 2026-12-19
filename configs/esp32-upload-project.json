@@ -1,0 +1,75 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "strings": {
+        "an#s.![f|QV7gYn=SK+=.-my string variable": [
+          "my string variable",
+          ""
+        ]
+      },
+      "variables": {
+        "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+          "my variable",
+          0
+        ]
+      },
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "b7v,V|2b2As@)mM:i0.?": {
+          "opcode": "dev-DFRobot-Esp32@0.0.2_start",
+          "next": "qB=h:LJul]%$d?u31NsN",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 240,
+          "y": 260
+        },
+        "qB=h:LJul]%$d?u31NsN": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "b7v,V|2b2As@)mM:i0.?",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "name": "背景",
+          "dataFormat": "svg",
+          "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+          "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    }
+  ],
+  "monitors": [],
+  "extensions": [
+    "dev-DFRobot-Esp32@0.0.2"
+  ],
+  "code": "",
+  "assets": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "1.5.76",
+    "refactorVersion": true,
+    "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) mind-desktop/2.0.7 Chrome/138.0.7204.100 Electron/37.2.2 Safari/537.36"
+  }
+}

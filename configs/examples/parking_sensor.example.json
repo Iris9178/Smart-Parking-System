@@ -1,0 +1,23 @@
+{
+  "wifi_ssid": "",
+  "wifi_password": "",
+  "mqtt_host": "",
+  "mqtt_port": 1883,
+  "mqtt_user": "siot",
+  "mqtt_password": "",
+  "occupied_level": 0,
+  "stable_ms": 300,
+  "slots": {
+    "A1": 13,
+    "A2": 14,
+    "A3": 26,
+    "A4": 17,
+    "A5": 5,
+    "B1": 18,
+    "B2": 25,
+    "B3": 16,
+    "B4": 27,
+    "B5": 23
+  },
+  "board_profile": "LY-AS-ESP32 V1.0 / classic ESP32-S"
+}

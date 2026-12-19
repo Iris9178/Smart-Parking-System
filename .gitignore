@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local credentials and device configuration
+.env
+.env.*
+!.env.example
+configs/local/
+*.pem
+*.key
+
+# Runtime data
+data/
+logs/
+photos/
+backups/
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# OS and local editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.code-workspace

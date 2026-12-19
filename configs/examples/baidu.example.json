@@ -1,0 +1,4 @@
+{
+  "ocr": {"api_key": "", "secret_key": ""},
+  "speech": {"api_key": "", "secret_key": ""}
+}

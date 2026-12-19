@@ -1,0 +1,68 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "strings": {},
+      "variables": {
+        "#Qc{he[SU_TG4m~~Ct1.-my variable": [
+          "my variable",
+          ""
+        ]
+      },
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "E.-KOLK`@;P:DGC;SpUQ": {
+          "opcode": "start",
+          "next": "Px,`Epy7I6Zw~0}UZECz",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 406,
+          "y": 277
+        },
+        "Px,`Epy7I6Zw~0}UZECz": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "E.-KOLK`@;P:DGC;SpUQ",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "name": "背景",
+          "dataFormat": "svg",
+          "assetId": "91fe29c00ea806ed1701ffd1624cb6d8",
+          "md5ext": "91fe29c00ea806ed1701ffd1624cb6d8.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    }
+  ],
+  "monitors": [],
+  "extensions": [],
+  "assets": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "1.5.76",
+    "refactorVersion": true,
+    "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) mind-desktop/2.0.7 Chrome/138.0.7204.100 Electron/37.2.2 Safari/537.36"
+  },
+  "code": ""
+}
